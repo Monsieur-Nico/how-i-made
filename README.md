@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml"><img alt="Site" src="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00FECE?labelColor=0A0E13"></a>
-  <img alt="Episodes: 1" src="https://img.shields.io/badge/episodes-1-00FECE?labelColor=0A0E13">
+  <img alt="Episodes: 2" src="https://img.shields.io/badge/episodes-2-00FECE?labelColor=0A0E13">
 </p>
 
 Every episode of **How I made…** is one small, finished project. The short video shows it go from an empty page to the result in under a minute. This repo has the rest: the full code, the tests, and a live version you can use right now.
@@ -23,6 +23,22 @@ Every episode of **How I made…** is one small, finished project. The short vid
 ## Episodes
 
 <table>
+  <tr>
+    <td width="180" valign="top">
+      <a href="episodes/02-secret-santa"><img src="episodes/02-secret-santa/cover.png" width="160" alt="Episode 02 cover: Names drawn. Nobody can peek. Not even the organiser."></a>
+    </td>
+    <td valign="top">
+      <sub>EP 02 · SECRET SANTA</sub>
+      <h3>Secret Santa, unspoiled</h3>
+      <p>Draw names fairly, with rules for couples, and send each person a private link that shows only who they got. No server: the match travels inside the link, so not even the organiser sees the pairs.</p>
+      <p>
+        <a href="https://monsieur-nico.github.io/how-i-made/02-secret-santa/"><b>Try it live</b></a>
+        &nbsp;·&nbsp; <a href="episodes/02-secret-santa">Code &amp; how it works</a>
+        &nbsp;·&nbsp; Video: coming soon
+      </p>
+      <sub>TypeScript · Vite · Vitest · Playwright</sub>
+    </td>
+  </tr>
   <tr>
     <td width="180" valign="top">
       <a href="episodes/01-discount-calculator"><img src="episodes/01-discount-calculator/cover.png" width="160" alt="Episode 01 cover: 40% off plus an extra 20% equals 52%, not 60%."></a>
