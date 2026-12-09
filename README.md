@@ -9,6 +9,10 @@
   &nbsp;·&nbsp;
   <a href="https://www.instagram.com/nicoscript/">Instagram</a>
   &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@thenicoscript">YouTube</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.tiktok.com/@nicoscript">TikTok</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/Monsieur-Nico/how-i-made/issues/new?template=episode-idea.yml">Suggest an episode</a>
 </p>
 
