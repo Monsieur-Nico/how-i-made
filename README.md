@@ -34,7 +34,7 @@ Every episode of **How I made…** is one small, finished project. The short vid
       <p>
         <a href="https://monsieur-nico.github.io/how-i-made/02-secret-santa/"><b>Try it live</b></a>
         &nbsp;·&nbsp; <a href="episodes/02-secret-santa">Code &amp; how it works</a>
-        &nbsp;·&nbsp; Video: coming soon
+        &nbsp;·&nbsp; Watch on <a href="https://www.instagram.com/reel/DgvZwUFhMmL/">Instagram</a>, <a href="https://youtube.com/shorts/xP1kq2BBt3k">YouTube</a> or <a href="https://www.tiktok.com/@nicoscript/video/7717399436204248321">TikTok</a>
       </p>
       <sub>TypeScript · Vite · Vitest · Playwright</sub>
     </td>
@@ -50,7 +50,7 @@ Every episode of **How I made…** is one small, finished project. The short vid
       <p>
         <a href="https://monsieur-nico.github.io/how-i-made/01-discount-calculator/"><b>Try it live</b></a>
         &nbsp;·&nbsp; <a href="episodes/01-discount-calculator">Code &amp; how it works</a>
-        &nbsp;·&nbsp; <a href="https://www.instagram.com/reel/DfzBziLBGHR/">Watch on Instagram</a>
+        &nbsp;·&nbsp; Watch on <a href="https://www.instagram.com/reel/DfzBziLBGHR/">Instagram</a>, <a href="https://youtube.com/shorts/2QRCRCwJapQ">YouTube</a> or <a href="https://www.tiktok.com/@nicoscript/video/7717397688559406356">TikTok</a>
       </p>
       <sub>TypeScript · Vite · Vitest · Playwright</sub>
     </td>
