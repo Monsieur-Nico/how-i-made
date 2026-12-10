@@ -282,3 +282,28 @@ footer {
     transition: none;
   }
 }
+
+/* Install as an app: sits under the page, outside the part that re-renders. */
+.install {
+  max-width: 34rem;
+  margin: -16px auto 0;
+  padding: 0 16px 40px;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.install[hidden] {
+  display: none;
+}
+
+.install p {
+  margin: 0;
+}
+
+.install b {
+  color: var(--ink);
+}

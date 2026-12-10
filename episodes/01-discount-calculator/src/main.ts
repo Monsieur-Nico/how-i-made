@@ -1,6 +1,7 @@
 import { applyStack, type Discount, type Result } from "./calc";
 import { currencySymbol, formatMoney, formatPercent } from "./format";
 import { CURRENCIES, readStack, writeStack, type Currency, type Stack } from "./url";
+import { setupInstall } from "./install";
 
 type Row = { kind: Discount["kind"]; value: number }; // a percentage, or an amount in currency units
 type State = { price: number; currency: Currency; rows: Row[] };
@@ -179,3 +180,5 @@ addAmount.addEventListener("click", () => {
 
 renderRows();
 update();
+
+setupInstall(document.getElementById("install")!);
