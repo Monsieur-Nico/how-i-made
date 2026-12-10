@@ -29,6 +29,21 @@ Every episode of **How I made…** is one small, finished project. The short vid
 <table>
   <tr>
     <td width="180" valign="top">
+      <a href="episodes/04-wifi-card"><img src="episodes/04-wifi-card/cover.png" width="160" alt="Episode 04 cover: Never spell your Wi-Fi password again, over a phone showing a Wi-Fi card with a QR code for Guest Wi-Fi."></a>
+    </td>
+    <td valign="top">
+      <sub>EP 04 · WI-FI CARD</sub>
+      <h3>Never spell your Wi-Fi password again</h3>
+      <p>A card your guests scan to join the Wi-Fi: a QR code, the network name and the password in large type, to print or save as an image. Made on the page; the password is never sent anywhere.</p>
+      <p>
+        <a href="https://monsieur-nico.github.io/how-i-made/04-wifi-card/"><b>Try it live</b></a>
+        &nbsp;·&nbsp; <a href="episodes/04-wifi-card">Code &amp; how it works</a>
+      </p>
+      <sub>TypeScript · Vite · Vitest · Playwright · qrcode-generator</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="180" valign="top">
       <a href="episodes/03-visits-left"><img src="episodes/03-visits-left/cover.png" width="160" alt="Episode 03 cover: You'll see them 60 more times, over a phone showing 60 more visits as dots."></a>
     </td>
     <td valign="top">
