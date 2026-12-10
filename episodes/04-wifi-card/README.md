@@ -29,7 +29,7 @@ WIFI:T:WPA;S:Guest Wi-Fi;P:sunny-otter-42;;
 `;` ends a field, so a password like `sun;ny"otter` would cut the code short. Five characters, `\ ; , : "`, need a backslash in front. That's one line in [`src/wifi.ts`](src/wifi.ts):
 
 ```ts
-value.replace(/[\;,:"]/g, (c) => `\\${c}`)
+value.replace(/[\\;,:"]/g, (c) => `\\${c}`)
 ```
 
 So the code for that password says `P:sun\;ny\"otter;`, and phones read it back correctly.
