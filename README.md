@@ -38,7 +38,7 @@ Every episode of **How I made…** is one small, finished project. The short vid
       <p>
         <a href="https://monsieur-nico.github.io/how-i-made/03-visits-left/"><b>Try it live</b></a>
         &nbsp;·&nbsp; <a href="episodes/03-visits-left">Code &amp; how it works</a>
-        &nbsp;·&nbsp; Watch on <a href="https://www.instagram.com/reel/Dgv9EMxuSSZ/">Instagram</a>, <a href="https://youtube.com/shorts/kyUSkmXtcCA">YouTube</a> or <a href="https://www.tiktok.com/@nicoscript/video/7717478851927919924">TikTok</a>
+        &nbsp;·&nbsp; Watch&nbsp; <a href="https://www.instagram.com/reel/Dgv9EMxuSSZ/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/instagram-dark.svg"><img src="assets/icons/instagram-light.svg" width="22" height="22" alt="Watch on Instagram" title="Watch on Instagram"></picture></a>&nbsp;&nbsp;<a href="https://youtube.com/shorts/kyUSkmXtcCA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/youtube-dark.svg"><img src="assets/icons/youtube-light.svg" width="22" height="22" alt="Watch on YouTube" title="Watch on YouTube"></picture></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@nicoscript/video/7717478851927919924"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiktok-dark.svg"><img src="assets/icons/tiktok-light.svg" width="22" height="22" alt="Watch on TikTok" title="Watch on TikTok"></picture></a>
       </p>
       <sub>TypeScript · Vite · Vitest · Playwright</sub>
     </td>
@@ -54,7 +54,7 @@ Every episode of **How I made…** is one small, finished project. The short vid
       <p>
         <a href="https://monsieur-nico.github.io/how-i-made/02-secret-santa/"><b>Try it live</b></a>
         &nbsp;·&nbsp; <a href="episodes/02-secret-santa">Code &amp; how it works</a>
-        &nbsp;·&nbsp; Watch on <a href="https://www.instagram.com/reel/DgvZwUFhMmL/">Instagram</a>, <a href="https://youtube.com/shorts/xP1kq2BBt3k">YouTube</a> or <a href="https://www.tiktok.com/@nicoscript/video/7717399436204248321">TikTok</a>
+        &nbsp;·&nbsp; Watch&nbsp; <a href="https://www.instagram.com/reel/DgvZwUFhMmL/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/instagram-dark.svg"><img src="assets/icons/instagram-light.svg" width="22" height="22" alt="Watch on Instagram" title="Watch on Instagram"></picture></a>&nbsp;&nbsp;<a href="https://youtube.com/shorts/xP1kq2BBt3k"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/youtube-dark.svg"><img src="assets/icons/youtube-light.svg" width="22" height="22" alt="Watch on YouTube" title="Watch on YouTube"></picture></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@nicoscript/video/7717399436204248321"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiktok-dark.svg"><img src="assets/icons/tiktok-light.svg" width="22" height="22" alt="Watch on TikTok" title="Watch on TikTok"></picture></a>
       </p>
       <sub>TypeScript · Vite · Vitest · Playwright</sub>
     </td>
@@ -70,7 +70,7 @@ Every episode of **How I made…** is one small, finished project. The short vid
       <p>
         <a href="https://monsieur-nico.github.io/how-i-made/01-discount-calculator/"><b>Try it live</b></a>
         &nbsp;·&nbsp; <a href="episodes/01-discount-calculator">Code &amp; how it works</a>
-        &nbsp;·&nbsp; Watch on <a href="https://www.instagram.com/reel/DfzBziLBGHR/">Instagram</a>, <a href="https://youtube.com/shorts/2QRCRCwJapQ">YouTube</a> or <a href="https://www.tiktok.com/@nicoscript/video/7717397688559406356">TikTok</a>
+        &nbsp;·&nbsp; Watch&nbsp; <a href="https://www.instagram.com/reel/DfzBziLBGHR/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/instagram-dark.svg"><img src="assets/icons/instagram-light.svg" width="22" height="22" alt="Watch on Instagram" title="Watch on Instagram"></picture></a>&nbsp;&nbsp;<a href="https://youtube.com/shorts/2QRCRCwJapQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/youtube-dark.svg"><img src="assets/icons/youtube-light.svg" width="22" height="22" alt="Watch on YouTube" title="Watch on YouTube"></picture></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@nicoscript/video/7717397688559406356"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiktok-dark.svg"><img src="assets/icons/tiktok-light.svg" width="22" height="22" alt="Watch on TikTok" title="Watch on TikTok"></picture></a>
       </p>
       <sub>TypeScript · Vite · Vitest · Playwright</sub>
     </td>
