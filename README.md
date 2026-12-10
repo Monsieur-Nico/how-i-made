@@ -38,6 +38,7 @@ Every episode of **How I made…** is one small, finished project. The short vid
       <p>
         <a href="https://monsieur-nico.github.io/how-i-made/03-visits-left/"><b>Try it live</b></a>
         &nbsp;·&nbsp; <a href="episodes/03-visits-left">Code &amp; how it works</a>
+        &nbsp;·&nbsp; Watch on <a href="https://www.instagram.com/reel/Dgv9EMxuSSZ/">Instagram</a>, <a href="https://youtube.com/shorts/kyUSkmXtcCA">YouTube</a> or <a href="https://www.tiktok.com/@nicoscript/video/7717478851927919924">TikTok</a>
       </p>
       <sub>TypeScript · Vite · Vitest · Playwright</sub>
     </td>
