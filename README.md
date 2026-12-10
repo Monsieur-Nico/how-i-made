@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml"><img alt="Site" src="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00FECE?labelColor=0A0E13"></a>
-  <img alt="Episodes: 2" src="https://img.shields.io/badge/episodes-2-00FECE?labelColor=0A0E13">
+  <img alt="Episodes: 3" src="https://img.shields.io/badge/episodes-3-00FECE?labelColor=0A0E13">
 </p>
 
 Every episode of **How I made…** is one small, finished project. The short video shows it go from an empty page to the result in under a minute. This repo has the rest: the full code, the tests, and a live version you can use right now.
@@ -27,6 +27,21 @@ Every episode of **How I made…** is one small, finished project. The short vid
 ## Episodes
 
 <table>
+  <tr>
+    <td width="180" valign="top">
+      <a href="episodes/03-visits-left"><img src="episodes/03-visits-left/cover.png" width="160" alt="Episode 03 cover: You'll see them 60 more times, over a phone showing 60 more visits as dots."></a>
+    </td>
+    <td valign="top">
+      <sub>EP 03 · VISITS LEFT</sub>
+      <h3>How many more times will you see them?</h3>
+      <p>Parents 65, seen three times a year, counting to 85: about 60 more visits. A page that counts yours, one dot per visit, at your own pace and with an end age you choose.</p>
+      <p>
+        <a href="https://monsieur-nico.github.io/how-i-made/03-visits-left/"><b>Try it live</b></a>
+        &nbsp;·&nbsp; <a href="episodes/03-visits-left">Code &amp; how it works</a>
+      </p>
+      <sub>TypeScript · Vite · Vitest · Playwright</sub>
+    </td>
+  </tr>
   <tr>
     <td width="180" valign="top">
       <a href="episodes/02-secret-santa"><img src="episodes/02-secret-santa/cover.png" width="160" alt="Episode 02 cover: Names drawn. Nobody can peek. Not even the organiser."></a>
