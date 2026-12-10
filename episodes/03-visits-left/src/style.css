@@ -327,27 +327,118 @@ footer {
   justify-self: stretch;
 }
 
-/* Install as an app: sits under the page, outside the part that re-renders. */
-.install {
-  max-width: 34rem;
-  margin: -16px auto 0;
-  padding: 0 16px 40px;
-  display: grid;
-  justify-items: center;
-  gap: 8px;
-  color: var(--muted);
-  font-size: 0.9rem;
-  text-align: center;
+/* Install as an app: a card under the page and a banner pinned to the bottom of the screen. */
+.install,
+.install-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--card);
+  border: 1px solid var(--accent-text);
+  border-radius: var(--radius);
+  padding: 14px 16px;
 }
 
-.install[hidden] {
+.install {
+  max-width: calc(34rem - 32px);
+  margin: -16px auto 40px;
+  width: calc(100% - 32px);
+}
+
+.install[hidden],
+.install-banner[hidden] {
   display: none;
 }
 
-.install p {
+.install img,
+.install-banner img {
+  flex: none;
+  border-radius: 12px;
+}
+
+.install-text {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.install-text p {
   margin: 0;
 }
 
-.install b {
+.install-title {
   color: var(--ink);
+  font-weight: 650;
+  font-size: 1rem;
+}
+
+.install-text b {
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.install .glyph,
+.install-banner .glyph {
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.2em;
+  fill: none;
+  stroke: var(--accent-text);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.install button.primary,
+.install-banner button.primary {
+  flex: none;
+  font-size: 0.95rem;
+  padding: 10px 16px;
+}
+
+.install-banner {
+  position: fixed;
+  z-index: 10;
+  left: 12px;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  max-width: 32rem;
+  margin: 0 auto;
+  padding-right: 8px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  animation: install-in 0.35s ease-out;
+}
+
+.install-close {
+  flex: none;
+  align-self: flex-start;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--muted);
+}
+
+/* Room under the page so the banner never covers its last lines. */
+body.has-install-banner {
+  padding-bottom: 120px;
+}
+
+@keyframes install-in {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .install-banner {
+    animation: none;
+  }
 }

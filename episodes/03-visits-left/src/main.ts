@@ -106,4 +106,4 @@ document.getElementById("copy")!.addEventListener("click", async (e) => {
 
 update();
 
-setupInstall(document.getElementById("install")!);
+setupInstall(document.getElementById("install")!, "Visits left");
