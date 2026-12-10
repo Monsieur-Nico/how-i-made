@@ -23,6 +23,14 @@ body:
       description: A sentence or two is plenty.
     validations:
       required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What's the surprising part?
+      description: "The one line that makes people stop scrolling: a number or fact most people get wrong."
+      placeholder: "40% off plus an extra 20% sounds like 60% off. It's 52%."
+    validations:
+      required: true
   - type: input
     id: handle
     attributes:
