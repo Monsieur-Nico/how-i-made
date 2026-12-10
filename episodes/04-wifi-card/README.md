@@ -14,7 +14,7 @@ This page makes the card on your own device: a QR code, the network name and the
 2. Pick the security type: **WPA / WPA2 / WPA3** (almost every home network), **WEP** (old routers) or **None** for an open network.
 3. Tick **Hidden network** if your router doesn't broadcast its name, and untick **Print the password on the card** if you only want the code.
 
-The card updates as you type. **Print** prints only the card, sized for an A6 sheet (105 × 148 mm). **Download PNG** saves a 1080 × 1920 image, the shape of a phone screen.
+The card updates as you type. **Print** prints only the card, sized for an A6 sheet (105 × 148 mm). **Download PNG** saves a 1080 × 1920 image, the shape of a phone screen. On an iPhone or iPad the first button is **Print or share**: it opens the share sheet with that image, where Print, AirDrop and Photos are, because Safari blocks a page that opens its print dialog twice.
 
 Nothing is saved, put in the address bar or sent anywhere. The QR code is drawn by [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator), bundled into the page, so nothing is fetched while you type.
 
@@ -61,6 +61,7 @@ Still to check by hand once: a printed card joins a real network from an iPhone 
 src/wifi.ts         the text inside the code, with the escaping, no browser code
 src/qr.ts           text -> QR code squares, and the SVG path that draws them
 src/card-image.ts   the phone-screen PNG
+src/print.ts        print, or the share sheet on iPhone and iPad
 src/main.ts         the page
 src/style.css       light and dark themes, and the A6 print layout
 tests/              unit tests (Vitest)
