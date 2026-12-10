@@ -4,7 +4,7 @@
 
 The second discount comes off the price that's left after the first one, not off the original price. This page stacks discounts the way a checkout does and shows the real price, the real percentage off, and every step in between.
 
-**[Try it live](https://monsieur-nico.github.io/how-i-made/01-discount-calculator/)** · Watch the video on [Instagram](https://www.instagram.com/reel/DfzBziLBGHR/), [YouTube](https://youtube.com/shorts/2QRCRCwJapQ) or [TikTok](https://www.tiktok.com/@nicoscript/video/7717397688559406356)
+**[Try it live](https://monsieur-nico.github.io/how-i-made/01-discount-calculator/)** · Watch the video&nbsp; <a href="https://www.instagram.com/reel/DfzBziLBGHR/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/instagram-dark.svg"><img src="../../assets/icons/instagram-light.svg" width="22" height="22" alt="Watch on Instagram" title="Watch on Instagram"></picture></a>&nbsp;&nbsp;<a href="https://youtube.com/shorts/2QRCRCwJapQ"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/youtube-dark.svg"><img src="../../assets/icons/youtube-light.svg" width="22" height="22" alt="Watch on YouTube" title="Watch on YouTube"></picture></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@nicoscript/video/7717397688559406356"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/tiktok-dark.svg"><img src="../../assets/icons/tiktok-light.svg" width="22" height="22" alt="Watch on TikTok" title="Watch on TikTok"></picture></a>
 
 <img src="screenshot.png" alt="The calculator on a phone: $100 with 40% then 20% off. You pay $48.00, that's 52% off, not 60%. Two bars compare 'sounds like 60%' with 'really 52%'." width="320">
 

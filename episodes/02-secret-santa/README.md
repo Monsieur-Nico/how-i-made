@@ -4,7 +4,7 @@ Every Secret Santa gets spoiled somehow. Someone draws their own name, a couple 
 
 This page draws the names fairly and gives each person a link that shows only who they got. The organiser only ever sees names and links, never the pairs.
 
-**[Try it live](https://monsieur-nico.github.io/how-i-made/02-secret-santa/)** · Watch the video on [Instagram](https://www.instagram.com/reel/DgvZwUFhMmL/), [YouTube](https://youtube.com/shorts/xP1kq2BBt3k) or [TikTok](https://www.tiktok.com/@nicoscript/video/7717399436204248321)
+**[Try it live](https://monsieur-nico.github.io/how-i-made/02-secret-santa/)** · Watch the video&nbsp; <a href="https://www.instagram.com/reel/DgvZwUFhMmL/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/instagram-dark.svg"><img src="../../assets/icons/instagram-light.svg" width="22" height="22" alt="Watch on Instagram" title="Watch on Instagram"></picture></a>&nbsp;&nbsp;<a href="https://youtube.com/shorts/xP1kq2BBt3k"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/youtube-dark.svg"><img src="../../assets/icons/youtube-light.svg" width="22" height="22" alt="Watch on YouTube" title="Watch on YouTube"></picture></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@nicoscript/video/7717399436204248321"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/tiktok-dark.svg"><img src="../../assets/icons/tiktok-light.svg" width="22" height="22" alt="Watch on TikTok" title="Watch on TikTok"></picture></a>
 
 <img src="screenshot.png" alt="Sofia's private link on a phone: 'Hi Sofia! You're the Secret Santa for… Leo', with a $30 budget and a Dec 24 exchange date." width="320">
 

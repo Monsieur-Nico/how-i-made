@@ -4,7 +4,7 @@ Grown-up children usually see their parents a few times a year, and nobody count
 
 This page counts yours: their age, how often you visit, and one dot for every visit left.
 
-**[Try it live](https://monsieur-nico.github.io/how-i-made/03-visits-left/)** · Watch the video on [Instagram](https://www.instagram.com/reel/Dgv9EMxuSSZ/), [YouTube](https://youtube.com/shorts/kyUSkmXtcCA) or [TikTok](https://www.tiktok.com/@nicoscript/video/7717478851927919924)
+**[Try it live](https://monsieur-nico.github.io/how-i-made/03-visits-left/)** · Watch the video&nbsp; <a href="https://www.instagram.com/reel/Dgv9EMxuSSZ/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/instagram-dark.svg"><img src="../../assets/icons/instagram-light.svg" width="22" height="22" alt="Watch on Instagram" title="Watch on Instagram"></picture></a>&nbsp;&nbsp;<a href="https://youtube.com/shorts/kyUSkmXtcCA"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/youtube-dark.svg"><img src="../../assets/icons/youtube-light.svg" width="22" height="22" alt="Watch on YouTube" title="Watch on YouTube"></picture></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@nicoscript/video/7717478851927919924"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/tiktok-dark.svg"><img src="../../assets/icons/tiktok-light.svg" width="22" height="22" alt="Watch on TikTok" title="Watch on TikTok"></picture></a>
 
 <img src="screenshot.png" alt="The page on a phone: 60 more visits, 3 a year for 20 years, counting to 85, shown as 60 small circles with the first 3 filled in for this year. One more visit a year makes it 80." width="320">
 
