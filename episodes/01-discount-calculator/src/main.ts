@@ -181,4 +181,4 @@ addAmount.addEventListener("click", () => {
 renderRows();
 update();
 
-setupInstall(document.getElementById("install")!);
+setupInstall(document.getElementById("install")!, "Real % off");

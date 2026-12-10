@@ -29,22 +29,45 @@ test("the page can be installed and works offline", async ({ page, context, requ
   await context.setOffline(false);
 });
 
-test("the install button appears when the browser offers it", async ({ page }) => {
-  await page.goto("/");
-  const button = page.getByRole("button", { name: "Install app" });
-  await expect(button).toBeHidden();
-
-  await page.evaluate(() => {
+const offerInstall = (page: import("@playwright/test").Page) =>
+  page.evaluate(() => {
     const offer = Object.assign(new Event("beforeinstallprompt", { cancelable: true }), {
       prompt: async () => { (window as unknown as { prompted: boolean }).prompted = true; },
       userChoice: Promise.resolve({ outcome: "accepted" }),
     });
     window.dispatchEvent(offer);
   });
-  await expect(button).toBeVisible();
-  await button.click();
+
+test("a banner and a card offer the install when the browser allows it", async ({ page }) => {
+  await page.goto("/");
+  const banner = page.getByRole("region", { name: "Get the app" });
+  const card = page.locator("#install");
+  await expect(banner).toBeHidden();
+  await expect(card).toBeHidden();
+
+  await offerInstall(page);
+  await expect(banner).toBeVisible();
+  await expect(banner.locator("img")).toHaveAttribute("src", /icon-192\.png$/);
+  await expect(card.getByRole("button", { name: "Install app" })).toBeVisible();
+
+  await banner.getByRole("button", { name: "Install", exact: true }).click();
   await expect.poll(() => page.evaluate(() => (window as unknown as { prompted?: boolean }).prompted)).toBe(true);
-  await expect(button).toBeHidden();
+  await expect(banner).toBeHidden();
+  await expect(card).toBeHidden();
+});
+
+test("closing the banner keeps it closed, and the card stays", async ({ page }) => {
+  await page.goto("/");
+  await offerInstall(page);
+  const banner = page.getByRole("region", { name: "Get the app" });
+  await banner.getByRole("button", { name: "Not now" }).click();
+  await expect(banner).toBeHidden();
+  await expect(page.locator("#install").getByRole("button", { name: "Install app" })).toBeVisible();
+
+  await page.reload();
+  await offerInstall(page);
+  await expect(page.locator("#install").getByRole("button", { name: "Install app" })).toBeVisible();
+  await expect(banner).toBeHidden();
 });
 
 test.describe("on an iPhone", () => {
@@ -52,9 +75,13 @@ test.describe("on an iPhone", () => {
     userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
   });
 
-  test("explains how to add it to the home screen", async ({ page }) => {
+  test("shows how to add it to the home screen, with Safari's icons", async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByText("Add to Home Screen")).toBeVisible();
-    await expect(page.getByRole("button", { name: "Install app" })).toBeHidden();
+    const banner = page.getByRole("region", { name: "Get the app" });
+    await expect(banner).toBeVisible();
+    await expect(banner.getByText("Add to Home Screen")).toBeVisible();
+    await expect(banner.locator("svg")).toHaveCount(2);
+    await expect(page.locator("#install").getByText("Add to Home Screen")).toBeVisible();
+    await expect(page.getByRole("button", { name: "Install app" })).toHaveCount(0);
   });
 });
