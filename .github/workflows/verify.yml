@@ -1,0 +1,96 @@
+# Runs `npm run verify` (type check, unit tests, build, e2e) for every episode a pull request touches.
+# The final `verify` job is the one to require: it passes when nothing changed and fails if any episode fails.
+name: Verify
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      episodes: ${{ steps.find.outputs.episodes }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Find the changed episodes
+        id: find
+        run: |
+          set -euo pipefail
+          all() { for dir in episodes/*/; do if [ -f "$dir/package.json" ]; then basename "$dir"; fi; done; }
+          if [ "${{ github.event_name }}" != "pull_request" ]; then
+            # A manual run checks every episode.
+            names="$(all)"
+          else
+            changed="$(git diff --name-only "origin/${{ github.base_ref }}...HEAD")"
+            if grep -qx '.github/workflows/verify.yml' <<<"$changed"; then
+              # A change to this workflow is tested against every episode.
+              names="$(all)"
+            else
+              names="$(grep -oP '^episodes/\K[^/]+(?=/)' <<<"$changed" | sort -u || true)"
+            fi
+          fi
+          # Keep only episodes that still exist (a PR may delete one).
+          episodes="$(for name in $names; do if [ -f "episodes/$name/package.json" ]; then echo "$name"; fi; done | jq -Rnc '[inputs | select(length > 0)]')"
+          echo "episodes=$episodes" >> "$GITHUB_OUTPUT"
+          echo "Episodes to verify: $episodes"
+
+  episode:
+    needs: changes
+    if: needs.changes.outputs.episodes != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        episode: ${{ fromJSON(needs.changes.outputs.episodes) }}
+    name: episode (${{ matrix.episode }})
+    defaults:
+      run:
+        working-directory: episodes/${{ matrix.episode }}
+    env:
+      CI: true
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: episodes/${{ matrix.episode }}/package-lock.json
+
+      - run: npm ci --no-fund --no-audit
+
+      - name: Make sure Chrome is installed for Playwright
+        run: |
+          if [ -x /opt/google/chrome/chrome ]; then
+            /opt/google/chrome/chrome --version
+          else
+            npx playwright install --with-deps chrome
+          fi
+
+      - run: npm run verify
+
+  verify:
+    needs: [changes, episode]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the result
+        run: |
+          echo "changes: ${{ needs.changes.result }}, episodes: ${{ needs.episode.result }}"
+          if [ "${{ needs.changes.result }}" != "success" ]; then exit 1; fi
+          case "${{ needs.episode.result }}" in
+            success|skipped) exit 0 ;;
+            *) exit 1 ;;
+          esac
