@@ -1,0 +1,24 @@
+{
+  "name": "Wi-Fi QR card for guests",
+  "short_name": "Wi-Fi card",
+  "description": "Make a Wi-Fi QR card for your guests. They scan it and join; the password never leaves the page.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0e13",
+  "theme_color": "#0a0e13",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
