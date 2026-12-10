@@ -4,7 +4,7 @@ Every time guests come over, someone reads out a 20-character Wi-Fi password, ge
 
 This page makes the card on your own device: a QR code, the network name and the password in large type. Print it, or save it as an image to show from a phone or tablet.
 
-**[Try it live](https://monsieur-nico.github.io/how-i-made/04-wifi-card/)**
+**[Try it live](https://monsieur-nico.github.io/how-i-made/04-wifi-card/)** · Watch the video&nbsp; <a href="https://www.instagram.com/reel/DgxMHu_tNng/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/instagram-dark.svg"><img src="../../assets/icons/instagram-light.svg" width="22" height="22" alt="Watch on Instagram" title="Watch on Instagram"></picture></a>&nbsp;&nbsp;<a href="https://youtube.com/shorts/luC4k2KstcQ"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/youtube-dark.svg"><img src="../../assets/icons/youtube-light.svg" width="22" height="22" alt="Watch on YouTube" title="Watch on YouTube"></picture></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@nicoscript/video/7717657350559108373"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/tiktok-dark.svg"><img src="../../assets/icons/tiktok-light.svg" width="22" height="22" alt="Watch on TikTok" title="Watch on TikTok"></picture></a>
 
 <img src="screenshot.png" alt="The page on a phone: a white card that says Scan to join the Wi-Fi, a large QR code, the network Guest Wi-Fi and the password sunny-otter-42, with Print and Download PNG buttons and the text inside the code underneath." width="320">
 
