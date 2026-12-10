@@ -1,5 +1,6 @@
 import { draw, type Exclusion } from "./draw";
 import { giftFromHash, giftLink, type Gift } from "./link";
+import { setupInstall } from "./install";
 
 const app = document.querySelector<HTMLElement>("#app")!;
 
@@ -229,3 +230,5 @@ function route() {
 
 window.addEventListener("hashchange", route);
 route();
+
+setupInstall(document.getElementById("install")!);

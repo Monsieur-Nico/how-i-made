@@ -1,5 +1,6 @@
 import { readInputs, writeInputs } from "./share";
 import { visitsLeft } from "./visits";
+import { setupInstall } from "./install";
 
 const app = document.querySelector<HTMLElement>("#app")!;
 /** Above this many visits the dots stop being readable on a phone, so only the number is shown. */
@@ -104,3 +105,5 @@ document.getElementById("copy")!.addEventListener("click", async (e) => {
 });
 
 update();
+
+setupInstall(document.getElementById("install")!);
