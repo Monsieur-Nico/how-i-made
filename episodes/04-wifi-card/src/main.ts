@@ -2,6 +2,7 @@ import { wifiPayload, type Security } from "./wifi";
 import { qrMatrix, qrPath } from "./qr";
 import { cardImage } from "./card-image";
 import { setupInstall } from "./install";
+import { printMethod } from "./print";
 
 const app = document.querySelector<HTMLElement>("#app")!;
 
@@ -49,6 +50,20 @@ const results = $<HTMLDivElement>("results");
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 
 let current: { matrix: boolean[][]; ssid: string; password: string | null } | null = null;
+/** The card as a PNG file, drawn as soon as the card changes so the share sheet can open straight from the tap. */
+let cardFile: Promise<File> | null = null;
+
+const canShareFiles = (() => {
+  try {
+    return navigator.canShare?.({ files: [new File([""], "card.png", { type: "image/png" })] }) ?? false;
+  } catch {
+    return false;
+  }
+})();
+const method = printMethod({ ua: navigator.userAgent, touchPoints: navigator.maxTouchPoints, canShareFiles });
+
+const fileName = (ssid: string) =>
+  `wifi-${ssid.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "network"}.png`;
 
 function update() {
   const security = $<HTMLSelectElement>("sec").value as Security;
@@ -59,6 +74,7 @@ function update() {
 
   if (!payload) {
     current = null;
+    cardFile = null;
     results.innerHTML = `<section class="card result muted" data-testid="empty"><h2>Type your network name to make the card.</h2></section>`;
     return;
   }
@@ -66,6 +82,8 @@ function update() {
   const matrix = qrMatrix(payload);
   const password = security === "nopass" ? null : $("show").checked ? network.password : undefined;
   current = { matrix, ssid: network.ssid, password: password ?? null };
+  const card = current;
+  cardFile = cardImage(card.matrix, card.ssid, card.password).then((blob) => new File([blob], fileName(card.ssid), { type: "image/png" }));
   const size = matrix.length;
   const passwordLine =
     password === null
@@ -86,7 +104,7 @@ function update() {
       ${passwordLine}
     </section>
     <div class="actions">
-      <button type="button" class="primary" id="print">Print</button>
+      <button type="button" class="primary" id="print">${method === "share" ? "Print or share" : "Print"}</button>
       <button type="button" id="png">Download PNG</button>
     </div>
     <p class="payload">Inside the code: <code data-testid="payload">${esc(payload)}</code></p>`;
@@ -98,13 +116,19 @@ form.addEventListener("submit", (e) => e.preventDefault());
 
 results.addEventListener("click", async (e) => {
   const button = (e.target as HTMLElement).closest("button");
-  if (!button || !current) return;
-  if (button.id === "print") window.print();
+  if (!button || !cardFile) return;
+  if (button.id === "print") {
+    if (method === "print") return window.print();
+    try {
+      await navigator.share({ files: [await cardFile] });
+    } catch {
+      // Closing the share sheet without picking anything lands here; there is nothing to undo.
+    }
+  }
   if (button.id === "png") {
-    const blob = await cardImage(current.matrix, current.ssid, current.password);
-    const url = URL.createObjectURL(blob);
-    const slug = current.ssid.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "network";
-    Object.assign(document.createElement("a"), { href: url, download: `wifi-${slug}.png` }).click();
+    const file = await cardFile;
+    const url = URL.createObjectURL(file);
+    Object.assign(document.createElement("a"), { href: url, download: file.name }).click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 });

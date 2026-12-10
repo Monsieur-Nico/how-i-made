@@ -6,11 +6,14 @@
  */
 export type InstallMode = "hidden" | "ios-hint" | "prompt";
 
+/** iPhone, iPad or iPod. iPadOS reports itself as a Mac; only the iPad has a touch screen. */
+export function isAppleMobile(ua: string, touchPoints: number): boolean {
+  return /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && touchPoints > 1);
+}
+
 export function installMode(env: { ua: string; standalone: boolean; touchPoints: number }): InstallMode {
   if (env.standalone) return "hidden";
-  // iPadOS reports itself as a Mac; only the iPad has a touch screen.
-  const ios = /iPhone|iPad|iPod/.test(env.ua) || (/Macintosh/.test(env.ua) && env.touchPoints > 1);
-  return ios ? "ios-hint" : "prompt";
+  return isAppleMobile(env.ua, env.touchPoints) ? "ios-hint" : "prompt";
 }
 
 interface InstallPrompt extends Event {

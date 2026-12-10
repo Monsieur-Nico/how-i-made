@@ -104,6 +104,63 @@ test("downloads a phone-screen PNG named after the network", async ({ page }) =>
   expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1080, 1920]);
 });
 
+/** Counts print() calls and records what share() is given, instead of opening the real dialogs. */
+const watchDialogs = (page: Page) =>
+  page.addInitScript(() => {
+    const log = { prints: 0, shares: [] as { name: string; type: string; size: number }[][] };
+    Object.assign(window, { dialogs: log });
+    window.print = () => void log.prints++;
+    Object.assign(navigator, {
+      canShare: (data: { files?: File[] }) => !!data.files?.length,
+      share: async (data: { files: File[] }) => {
+        log.shares.push(data.files.map((f) => ({ name: f.name, type: f.type, size: f.size })));
+      },
+    });
+  });
+const dialogs = (page: Page) =>
+  page.evaluate(() => (window as unknown as { dialogs: { prints: number; shares: { name: string; type: string; size: number }[][] } }).dialogs);
+
+test("on a computer, Print prints the card every time", async ({ page }) => {
+  await watchDialogs(page);
+  await page.goto("/");
+  await fillGuest(page);
+  const print = page.getByRole("button", { name: "Print" });
+  await print.click();
+  await print.click();
+  await expect.poll(async () => (await dialogs(page)).prints).toBe(2);
+  expect((await dialogs(page)).shares).toEqual([]);
+});
+
+test.describe("on an iPhone", () => {
+  test.use({
+    userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+    hasTouch: true,
+  });
+
+  test("Print opens the share sheet with the card, every time, and never Safari's print dialog", async ({ page }) => {
+    await watchDialogs(page);
+    await page.goto("/");
+    await fillGuest(page);
+    const print = page.getByRole("button", { name: "Print or share" });
+    await print.click();
+    await print.click();
+    await expect.poll(async () => (await dialogs(page)).shares.length).toBe(2);
+    const { prints, shares } = await dialogs(page);
+    expect(prints).toBe(0);
+    expect(shares[0]).toEqual([{ name: "wifi-guest-wi-fi.png", type: "image/png", size: expect.any(Number) }]);
+    expect(shares[0]![0]!.size).toBeGreaterThan(1000);
+  });
+
+  test("the shared card is the one on screen, after the password changes", async ({ page }) => {
+    await watchDialogs(page);
+    await page.goto("/");
+    await fillGuest(page);
+    await page.getByLabel("Network name").fill("Attic");
+    await page.getByRole("button", { name: "Print or share" }).click();
+    await expect.poll(async () => (await dialogs(page)).shares[0]?.[0]?.name).toBe("wifi-attic.png");
+  });
+});
+
 test("prints only the card, on an A6 page", async ({ page }) => {
   await page.goto("/");
   await fillGuest(page);
