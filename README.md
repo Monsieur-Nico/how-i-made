@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml"><img alt="Site" src="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00FECE?labelColor=0A0E13"></a>
-  <img alt="Episodes: 2" src="https://img.shields.io/badge/episodes-2-00FECE?labelColor=0A0E13">
+  <img alt="Episodes: 3" src="https://img.shields.io/badge/episodes-3-00FECE?labelColor=0A0E13">
 </p>
 
 Every episode of **How I made…** is one small, finished project. The short video shows it go from an empty page to the result in under a minute. This repo has the rest: the full code, the tests, and a live version you can use right now.
@@ -27,6 +27,21 @@ Every episode of **How I made…** is one small, finished project. The short vid
 ## Episodes
 
 <table>
+  <tr>
+    <td width="180" valign="top">
+      <a href="episodes/03-unit-price"><img src="episodes/03-unit-price/cover.png" width="160" alt="Episode 03 cover: the bigger pack is not always cheaper."></a>
+    </td>
+    <td valign="top">
+      <sub>EP 03 · UNIT PRICE</sub>
+      <h3>Is the bigger pack cheaper?</h3>
+      <p>500 g for $2.40 or 1.2 kg for $6.00? The big bag costs 4% more per gram. A page that compares packs by what you really pay per 100 g, 100 ml or item, multipacks and mixed units included.</p>
+      <p>
+        <a href="https://monsieur-nico.github.io/how-i-made/03-unit-price/"><b>Try it live</b></a>
+        &nbsp;·&nbsp; <a href="episodes/03-unit-price">Code &amp; how it works</a>
+      </p>
+      <sub>TypeScript · Vite · Vitest · Playwright</sub>
+    </td>
+  </tr>
   <tr>
     <td width="180" valign="top">
       <a href="episodes/02-secret-santa"><img src="episodes/02-secret-santa/cover.png" width="160" alt="Episode 02 cover: Names drawn. Nobody can peek. Not even the organiser."></a>
