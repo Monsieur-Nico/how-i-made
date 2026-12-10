@@ -1,0 +1,24 @@
+{
+  "name": "Secret Santa, unspoiled",
+  "short_name": "Secret Santa",
+  "description": "Draw Secret Santa names fairly and give each person a private link that shows only who they got.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0e13",
+  "theme_color": "#0a0e13",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
