@@ -53,7 +53,7 @@ npm run verify     # type check, both test suites and a production build
 
 The tests were written before the code. The browser tests scan the card's own QR code, check that the password never appears in the address bar or in any request, and check that every piece of text passes 4.5:1 contrast in light and dark mode.
 
-Still to check by hand once: a printed card joins a real network from an iPhone and from an Android phone.
+Checked by hand on real phones (December 2026): a printed card joins a real network from an iPhone and from an Android phone, and on the iPhone **Print or share** opens the share sheet every time it is tapped.
 
 ## Files
 
