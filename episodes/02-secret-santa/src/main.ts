@@ -231,4 +231,4 @@ function route() {
 window.addEventListener("hashchange", route);
 route();
 
-setupInstall(document.getElementById("install")!);
+setupInstall(document.getElementById("install")!, "Secret Santa");
