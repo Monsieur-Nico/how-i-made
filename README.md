@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml"><img alt="Site" src="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00FECE?labelColor=0A0E13"></a>
-  <img alt="Episodes: 3" src="https://img.shields.io/badge/episodes-3-00FECE?labelColor=0A0E13">
+  <img alt="Episodes: 5" src="https://img.shields.io/badge/episodes-5-00FECE?labelColor=0A0E13">
 </p>
 
 Every episode of **How I made…** is one small, finished project. The short video shows it go from an empty page to the result in under a minute. This repo has the rest: the full code, the tests, and a live version you can use right now.
@@ -27,6 +27,21 @@ Every episode of **How I made…** is one small, finished project. The short vid
 ## Episodes
 
 <table>
+  <tr>
+    <td width="180" valign="top">
+      <a href="episodes/05-fair-split"><img src="episodes/05-fair-split/cover.png" width="160" alt="Episode 05 cover: Splitting evenly? Sam overpays $?, a quiz card over the Fair split page on a phone."></a>
+    </td>
+    <td valign="top">
+      <sub>EP 05 · FAIR SPLIT</sub>
+      <h3>Split the bill by who had what</h3>
+      <p>Sam had a $12 salad; an even split charges $37.80. A page that splits the bill by who had what, with tax and tip shared in proportion, to the cent. The bill lives in the link, for the group chat.</p>
+      <p>
+        <a href="https://monsieur-nico.github.io/how-i-made/05-fair-split/"><b>Try it live</b></a>
+        &nbsp;·&nbsp; <a href="episodes/05-fair-split">Code &amp; how it works</a>
+      </p>
+      <sub>TypeScript · Vite · Vitest · Playwright</sub>
+    </td>
+  </tr>
   <tr>
     <td width="180" valign="top">
       <a href="episodes/04-wifi-card"><img src="episodes/04-wifi-card/cover.png" width="160" alt="Episode 04 cover: Never spell your Wi-Fi password again, over a phone showing a Wi-Fi card with a QR code for Guest Wi-Fi."></a>
