@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml"><img alt="Site" src="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00FECE?labelColor=0A0E13"></a>
-  <img alt="Episodes: 5" src="https://img.shields.io/badge/episodes-5-00FECE?labelColor=0A0E13">
+  <img alt="Episodes: 6" src="https://img.shields.io/badge/episodes-6-00FECE?labelColor=0A0E13">
 </p>
 
 Every episode of **How I made…** is one small, finished project. The short video shows it go from an empty page to the result in under a minute. This repo has the rest: the full code, the tests, and a live version you can use right now.
@@ -27,6 +27,21 @@ Every episode of **How I made…** is one small, finished project. The short vid
 ## Episodes
 
 <table>
+  <tr>
+    <td width="180" valign="top">
+      <a href="episodes/06-coin-flip"><img src="episodes/06-coin-flip/cover.png" width="160" alt="Episode 06 cover: A coin flip isn't 50/50, over the Coin flip page on a phone, the study's coin at 50.8% same side next to a perfect coin at 50%."></a>
+    </td>
+    <td valign="top">
+      <sub>EP 06 · COIN FLIP</sub>
+      <h3>A coin flip isn't 50/50</h3>
+      <p>Flipped by hand, a coin lands on the side it started on 50.8% of the time (350,757 flips, Bartoš et al. 2023). A page that flips it 10,000 or 350,757 times next to a perfect coin, and a fair call that hides how the coin starts.</p>
+      <p>
+        <a href="https://monsieur-nico.github.io/how-i-made/06-coin-flip/"><b>Try it live</b></a>
+        &nbsp;·&nbsp; <a href="episodes/06-coin-flip">Code &amp; how it works</a>
+      </p>
+      <sub>TypeScript · Vite · Vitest · Playwright</sub>
+    </td>
+  </tr>
   <tr>
     <td width="180" valign="top">
       <a href="episodes/05-fair-split"><img src="episodes/05-fair-split/cover.png" width="160" alt="Episode 05 cover: Splitting evenly? Sam overpays $?, a quiz card over the Fair split page on a phone."></a>
