@@ -1,0 +1,546 @@
+/* nicoscript brand: mint on near-black. Dark is the default; light follows the visitor's system setting. */
+:root {
+  color-scheme: dark light;
+  --bg: #0a0e13;
+  --card: #111821;
+  --ink: #f4f6fb;
+  --muted: #9aa4b2;
+  --line: #1f2a36;
+  --accent: #00fece;
+  --accent-ink: #0a0e13;
+  --accent-text: #00fece;
+  --error: #ff8a8a;
+  --focus: #00fece;
+  --glow: rgba(0, 254, 206, 0.07);
+  --radius: 18px;
+  --heading: "Segoe UI Semibold", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --body: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, "SF Mono", monospace;
+  font-family: var(--body);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #fafaf8;
+    --card: #ffffff;
+    --ink: #14161a;
+    --muted: #545b66;
+    --line: #e3e6ea;
+    --accent-text: #00705c;
+    --error: #b42318;
+    --focus: #00705c;
+    --glow: rgba(0, 254, 206, 0.12);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(60rem 40rem at 100% 0%, var(--glow), transparent 60%),
+    radial-gradient(50rem 40rem at 0% 100%, var(--glow), transparent 60%),
+    var(--bg);
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+main {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 28px 16px 40px;
+  display: grid;
+  gap: 16px;
+}
+
+.brand-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.kicker {
+  margin: 0;
+  color: var(--accent-text);
+  font-family: var(--heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.handle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.handle:hover {
+  color: var(--ink);
+}
+
+h1 {
+  margin: 0;
+  font-family: var(--heading);
+  font-size: clamp(2rem, 9vw, 2.8rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  margin: 0;
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 1.3rem;
+  letter-spacing: -0.01em;
+}
+
+.lede {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: grid;
+  gap: 14px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+}
+
+label,
+legend {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.opt {
+  font-weight: 400;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  min-width: 0;
+  width: 100%;
+}
+
+textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+::placeholder {
+  color: var(--muted);
+  font-weight: 400;
+  opacity: 1;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: grid;
+  gap: 10px;
+}
+
+button {
+  font: inherit;
+  font-weight: 650;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--accent-text);
+}
+
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  font-size: 1.05rem;
+  padding: 14px;
+}
+
+button.primary:hover {
+  filter: brightness(1.06);
+}
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+footer {
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.hint {
+  margin: -6px 0 0;
+  color: var(--muted);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* The coin: tallies, the running-rate chart, one flip and the fair call. */
+
+.tallies {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.tally {
+  display: grid;
+  gap: 2px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg);
+}
+
+.tally.study {
+  border-color: var(--accent-text);
+}
+
+.tally-name,
+.tally-label,
+.tally-count {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.tally-name {
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.tally-rate {
+  font-family: var(--heading);
+  font-size: clamp(2rem, 10vw, 2.6rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.study .tally-rate,
+.lede-rate {
+  color: var(--accent-text);
+}
+
+.tally-count {
+  font-variant-numeric: tabular-nums;
+}
+
+.chart {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.chart polyline {
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.study-line {
+  stroke: var(--accent-text);
+}
+
+.fair-line {
+  stroke: var(--muted);
+}
+
+.guide {
+  stroke: var(--line);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.study-guide {
+  stroke: var(--accent-text);
+  opacity: 0.6;
+}
+
+.guide-label {
+  fill: var(--muted);
+  font: 600 11px var(--body);
+}
+
+.study-label {
+  fill: var(--accent-text);
+}
+
+.extra,
+.note {
+  margin: 0;
+  color: var(--muted);
+}
+
+.actions {
+  display: grid;
+  gap: 10px;
+}
+
+.start {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  align-items: center;
+}
+
+.start legend {
+  margin-bottom: 8px;
+}
+
+.start label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.start input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.coin-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.coin {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  box-shadow: inset 0 0 0 5px rgba(10, 14, 19, 0.18);
+  font-family: var(--heading);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.coin.spinning {
+  animation: coin-spin 0.45s ease-out;
+}
+
+@keyframes coin-spin {
+  from {
+    transform: rotateX(0) translateY(0);
+  }
+  50% {
+    transform: rotateX(900deg) translateY(-26px);
+  }
+  to {
+    transform: rotateX(1800deg) translateY(0);
+  }
+}
+
+.flip-result,
+.fair-result {
+  margin: 0;
+  font-family: var(--heading);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.fair-result {
+  font-size: 1.8rem;
+}
+
+footer p {
+  margin: 0 0 6px;
+}
+
+footer a {
+  color: var(--accent-text);
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coin,
+  .coin.spinning {
+    animation: none;
+  }
+}
+
+/* Install as an app: a card under the page and a banner pinned to the bottom of the screen. */
+.install,
+.install-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--card);
+  border: 1px solid var(--accent-text);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+
+.install {
+  max-width: calc(34rem - 32px);
+  margin: -16px auto 40px;
+  width: calc(100% - 32px);
+}
+
+.install[hidden],
+.install-banner[hidden] {
+  display: none;
+}
+
+.install img,
+.install-banner img {
+  flex: none;
+  border-radius: 12px;
+}
+
+.install-text {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.install-text p {
+  margin: 0;
+}
+
+.install-title {
+  color: var(--ink);
+  font-weight: 650;
+  font-size: 1rem;
+}
+
+.install-text b {
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.install .glyph,
+.install-banner .glyph {
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.2em;
+  fill: none;
+  stroke: var(--accent-text);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.install button.primary,
+.install-banner button.primary {
+  flex: none;
+  font-size: 0.95rem;
+  padding: 10px 16px;
+}
+
+.install-banner {
+  position: fixed;
+  z-index: 10;
+  left: 12px;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  max-width: 32rem;
+  margin: 0 auto;
+  padding-right: 8px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  animation: install-in 0.35s ease-out;
+}
+
+.install-close {
+  flex: none;
+  align-self: flex-start;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--muted);
+}
+
+/* Room under the page so the banner never covers its last lines. */
+body.has-install-banner {
+  padding-bottom: 120px;
+}
+
+@keyframes install-in {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .install-banner {
+    animation: none;
+  }
+}

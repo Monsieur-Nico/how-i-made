@@ -1,0 +1,24 @@
+{
+  "name": "Coin flip: it isn't 50/50",
+  "short_name": "Coin flip",
+  "description": "Flip a coin from heads up or tails up, then 10,000 or 350,757 times: by hand it lands on the side it started on 50.8% of the time.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0e13",
+  "theme_color": "#0a0e13",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
