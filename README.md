@@ -38,6 +38,7 @@ Every episode of **How I made…** is one small, finished project. The short vid
       <p>
         <a href="https://monsieur-nico.github.io/how-i-made/05-fair-split/"><b>Try it live</b></a>
         &nbsp;·&nbsp; <a href="episodes/05-fair-split">Code &amp; how it works</a>
+        &nbsp;·&nbsp; Watch&nbsp; <a href="https://www.instagram.com/reel/Dg20x2Wv0DO/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/instagram-dark.svg"><img src="assets/icons/instagram-light.svg" width="22" height="22" alt="Watch on Instagram" title="Watch on Instagram"></picture></a>&nbsp;&nbsp;<a href="https://youtube.com/shorts/uFgwdaMuwk0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/youtube-dark.svg"><img src="assets/icons/youtube-light.svg" width="22" height="22" alt="Watch on YouTube" title="Watch on YouTube"></picture></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@nicoscript/video/7718469211445579029"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiktok-dark.svg"><img src="assets/icons/tiktok-light.svg" width="22" height="22" alt="Watch on TikTok" title="Watch on TikTok"></picture></a>
       </p>
       <sub>TypeScript · Vite · Vitest · Playwright</sub>
     </td>

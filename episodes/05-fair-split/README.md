@@ -4,7 +4,7 @@ Dinner for four. Sam had a $12 salad; Alex had a $34 steak and three drinks. Wit
 
 This page splits it by who had what. Each person pays for what they ordered, plus their share of the tax and tip, next to what an even split would have charged them.
 
-**[Try it live](https://monsieur-nico.github.io/how-i-made/05-fair-split/)**
+**[Try it live](https://monsieur-nico.github.io/how-i-made/05-fair-split/)** · Watch the video&nbsp; <a href="https://www.instagram.com/reel/Dg20x2Wv0DO/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/instagram-dark.svg"><img src="../../assets/icons/instagram-light.svg" width="22" height="22" alt="Watch on Instagram" title="Watch on Instagram"></picture></a>&nbsp;&nbsp;<a href="https://youtube.com/shorts/uFgwdaMuwk0"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/youtube-dark.svg"><img src="../../assets/icons/youtube-light.svg" width="22" height="22" alt="Watch on YouTube" title="Watch on YouTube"></picture></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@nicoscript/video/7718469211445579029"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/tiktok-dark.svg"><img src="../../assets/icons/tiktok-light.svg" width="22" height="22" alt="Watch on TikTok" title="Watch on TikTok"></picture></a>
 
 <img src="screenshot.png" alt="The page on a phone: Who pays what. Sam $15.12, Sam saves $22.68; Alex $73.08, Alex pays $35.28 more; Jo $32.76; Kim $30.24; each next to an even split of $37.80, and the bill of $151.20 broken into food, tax and tip." width="320">
 
