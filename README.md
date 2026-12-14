@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml"><img alt="Site" src="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00FECE?labelColor=0A0E13"></a>
-  <img alt="Episodes: 5" src="https://img.shields.io/badge/episodes-5-00FECE?labelColor=0A0E13">
+  <img alt="Episodes: 6" src="https://img.shields.io/badge/episodes-6-00FECE?labelColor=0A0E13">
 </p>
 
 Every episode of **How I made…** is one small, finished project. The short video shows it go from an empty page to the result in under a minute. This repo has the rest: the full code, the tests, and a live version you can use right now.
@@ -27,6 +27,21 @@ Every episode of **How I made…** is one small, finished project. The short vid
 ## Episodes
 
 <table>
+  <tr>
+    <td width="180" valign="top">
+      <a href="episodes/06-one-line"><img src="episodes/06-one-line/cover.png" width="160" alt="Episode 06 cover: This is one single line, under the Mona Lisa drawn as one unbroken line on a phone."></a>
+    </td>
+    <td valign="top">
+      <sub>EP 06 · ONE LINE</sub>
+      <h3>Any picture, drawn in one single line</h3>
+      <p>The pen never lifts: 30,000 dots, more where the picture is dark, joined by one path that always walks to the nearest dot left. Printed on A4, the Mona Lisa's line is 30 metres long. Your photo never leaves your device.</p>
+      <p>
+        <a href="https://monsieur-nico.github.io/how-i-made/06-one-line/"><b>Try it live</b></a>
+        &nbsp;·&nbsp; <a href="episodes/06-one-line">Code &amp; how it works</a>
+      </p>
+      <sub>TypeScript · Vite · Vitest · Playwright · Web Workers</sub>
+    </td>
+  </tr>
   <tr>
     <td width="180" valign="top">
       <a href="episodes/05-fair-split"><img src="episodes/05-fair-split/cover.png" width="160" alt="Episode 05 cover: Splitting evenly? Sam overpays $?, a quiz card over the Fair split page on a phone."></a>
