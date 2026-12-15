@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml"><img alt="Site" src="https://github.com/Monsieur-Nico/how-i-made/actions/workflows/pages.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00FECE?labelColor=0A0E13"></a>
-  <img alt="Episodes: 6" src="https://img.shields.io/badge/episodes-6-00FECE?labelColor=0A0E13">
+  <img alt="Episodes: 7" src="https://img.shields.io/badge/episodes-7-00FECE?labelColor=0A0E13">
 </p>
 
 Every episode of **How I made…** is one small, finished project. The short video shows it go from an empty page to the result in under a minute. This repo has the rest: the full code, the tests, and a live version you can use right now.
@@ -27,6 +27,21 @@ Every episode of **How I made…** is one small, finished project. The short vid
 ## Episodes
 
 <table>
+  <tr>
+    <td width="180" valign="top">
+      <a href="episodes/07-photo-secrets"><img src="episodes/07-photo-secrets/cover.png" width="160" alt="Episode 07 cover: This photo knows where you live, over a sample photo on a phone."></a>
+    </td>
+    <td valign="top">
+      <sub>EP 07 · PHOTO SECRETS</sub>
+      <h3>This photo knows where you live</h3>
+      <p>A phone photo can carry the exact spot it was taken, the time to the second and the phone that took it. Drop one in and the page shows all of it, with the spot on a world map, then saves a clean copy and reads it back to prove nothing is left. The photo never leaves the page.</p>
+      <p>
+        <a href="https://monsieur-nico.github.io/how-i-made/07-photo-secrets/"><b>Try it live</b></a>
+        &nbsp;·&nbsp; <a href="episodes/07-photo-secrets">Code &amp; how it works</a>
+      </p>
+      <sub>TypeScript · Vite · Vitest · Playwright</sub>
+    </td>
+  </tr>
   <tr>
     <td width="180" valign="top">
       <a href="episodes/06-one-line"><img src="episodes/06-one-line/cover.png" width="160" alt="Episode 06 cover: This is one single line, under the Mona Lisa drawn as one unbroken line on a phone."></a>
