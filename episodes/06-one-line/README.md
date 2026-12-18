@@ -4,7 +4,7 @@ This Mona Lisa is one line. The pen never lifts: one path runs through 30,000 do
 
 This page redraws any photo that way, right in your browser. Your photo never leaves your device.
 
-**[Try it live](https://monsieur-nico.github.io/how-i-made/06-one-line/)**
+**[Try it live](https://monsieur-nico.github.io/how-i-made/06-one-line/)** · Watch the video&nbsp; <a href="https://www.instagram.com/reel/Dg7S_FBB135/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/instagram-dark.svg"><img src="../../assets/icons/instagram-light.svg" width="22" height="22" alt="Watch on Instagram" title="Watch on Instagram"></picture></a>&nbsp;&nbsp;<a href="https://youtube.com/shorts/ST4ud6Vdbbo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/youtube-dark.svg"><img src="../../assets/icons/youtube-light.svg" width="22" height="22" alt="Watch on YouTube" title="Watch on YouTube"></picture></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@nicoscript/video/7718964104681114900"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icons/tiktok-dark.svg"><img src="../../assets/icons/tiktok-light.svg" width="22" height="22" alt="Watch on TikTok" title="Watch on TikTok"></picture></a>
 
 <img src="screenshot.png" alt="The page on a phone: the Mona Lisa drawn as one unbroken black line on cream paper, with Pick a photo and Try the Mona Lisa buttons, a detail slider at 30,000 dots, and the line: one line through 30,000 dots, printed on A4 it would be 30.0 m long." width="320">
 
