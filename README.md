@@ -29,21 +29,6 @@ Every episode of **How I made…** is one small, finished project. The short vid
 <table>
   <tr>
     <td width="180" valign="top">
-      <a href="episodes/07-photo-secrets"><img src="episodes/07-photo-secrets/cover.png" width="160" alt="Episode 07 cover: This photo knows where you live, over a sample photo on a phone."></a>
-    </td>
-    <td valign="top">
-      <sub>EP 07 · PHOTO SECRETS</sub>
-      <h3>This photo knows where you live</h3>
-      <p>A phone photo can carry the exact spot it was taken, the time to the second and the phone that took it. Drop one in and the page shows all of it, with the spot on a world map, then saves a clean copy and reads it back to prove nothing is left. The photo never leaves the page.</p>
-      <p>
-        <a href="https://monsieur-nico.github.io/how-i-made/07-photo-secrets/"><b>Try it live</b></a>
-        &nbsp;·&nbsp; <a href="episodes/07-photo-secrets">Code &amp; how it works</a>
-      </p>
-      <sub>TypeScript · Vite · Vitest · Playwright</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="180" valign="top">
       <a href="episodes/06-one-line"><img src="episodes/06-one-line/cover.png" width="160" alt="Episode 06 cover: This is one single line, under the Mona Lisa drawn as one unbroken line on a phone."></a>
     </td>
     <td valign="top">
