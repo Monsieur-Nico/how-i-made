@@ -1,0 +1,24 @@
+{
+  "name": "Longer days: sunsets are already getting later",
+  "short_name": "Longer days",
+  "description": "See when sunsets started getting later in your city, how much daylight you win back after the shortest day, and when you get your first extra hour.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0e13",
+  "theme_color": "#0a0e13",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
