@@ -29,6 +29,21 @@ Every episode of **How I made…** is one small, finished project. The short vid
 <table>
   <tr>
     <td width="180" valign="top">
+      <a href="episodes/07-solstice"><img src="episodes/07-solstice/cover.png" width="160" alt="Episode 07 cover: Sunsets are already getting later, over New York's answer on a phone, getting later since December 7."></a>
+    </td>
+    <td valign="top">
+      <sub>EP 07 · LONGER DAYS</sub>
+      <h3>Sunsets are already getting later</h3>
+      <p>The shortest day is 21 December, but in most of the north the evenings started getting lighter before it. Pick a city and the page shows when its sunsets turned, its latest sunrise, the daylight won back by New Year and the day you get your first extra hour, with both curves drawn around the shortest day.</p>
+      <p>
+        <a href="https://monsieur-nico.github.io/how-i-made/07-solstice/"><b>Try it live</b></a>
+        &nbsp;·&nbsp; <a href="episodes/07-solstice">Code &amp; how it works</a>
+      </p>
+      <sub>TypeScript · Vite · suncalc · Vitest · Playwright</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="180" valign="top">
       <a href="episodes/06-one-line"><img src="episodes/06-one-line/cover.png" width="160" alt="Episode 06 cover: This is one single line, under the Mona Lisa drawn as one unbroken line on a phone."></a>
     </td>
     <td valign="top">
